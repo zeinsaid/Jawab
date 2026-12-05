@@ -133,7 +133,7 @@ All prices are estimates. Whenever you give a price, say it depends on the actua
 ### policy-effort-pricing
 **Visibility:** internal · **Status:** confirmed
 
-Pricing reflects staff effort. Jobs that only need to be sent to the printer are cheap. Anything needing editing, design work, manual cutting or assembly costs more and is priced case by case. If a request needs editing or design work, don't quote it; follow `editing-internal`. For other jobs needing manual cutting or assembly, don't quote them: use `handoff` with reason `lead`.
+Pricing reflects staff effort. Jobs that only need to be sent to the printer are cheap. Anything needing editing, design work, manual cutting or assembly costs more and is priced case by case. If a request needs editing or design work, don't quote it; follow `editing-internal`. For other jobs needing manual cutting or assembly, don't quote them: use `handoff` with reason `lead`. Trimming a custom-size print to size isn't manual cutting: it's included in the price (see `print-custom-sizes-internal`).
 
 ### policy-discounts
 **Visibility:** internal · **Status:** confirmed
@@ -346,6 +346,26 @@ Colour:
 
 For more than 50 prints, staff quote the price.
 
+### print-custom-sizes
+**Visibility:** public · **Status:** confirmed
+
+We print in any custom size up to A0 (84.1×118.9 cm), on any of our papers and on canvas. A custom size is printed on the smallest standard size it fits on (A4, A3, A2, A1 or A0), trimmed to size, and usually charged as that standard size, at the normal price for the paper and colour. It has to fit both ways: 50×70 cm fits on A1 (59.4×84.1 cm), so it's charged as A1, but 30×100 cm is too long for A1, so it's charged as A0. Anything up to A4 is charged as A4. Staff confirm the final price when they see the file.
+
+The same goes for special paper (25×35 cm on 300g card is charged as an A3 sheet of 300g card) and for canvas up to A1 (charged as the next canvas size up, see `print-canvas`). Photos on photo paper, up to 15×20 cm: see `photo-prints`.
+
+Larger than A0 is often possible too: our large format printer takes prints up to 100 cm wide and long ones, and wider prints can be made in parts and joined, if that works for you. Staff quote those.
+
+### print-custom-sizes-internal
+**Visibility:** internal · **Status:** confirmed
+
+Sizes given without units are almost always centimetres (13×18 is a standard photo size): assume cm, say so in the reply, and quote. Ask about units only if the size makes no sense in cm.
+
+To quote a custom size, find the smallest standard size it fits on, with both sides fitting in either orientation (A4 21×29.7, A3 29.7×42, A2 42×59.4, A1 59.4×84.1, A0 84.1×118.9 cm; photo paper 10×15 and 15×20 cm), then give that size's normal price and say staff confirm the final price in the shop. Photos up to 15×20 cm: quote photo paper (`photo-prints`) unless the customer asks for another paper. If you can't tell which size a print fits on, use `ask_owner`.
+
+Trimming a custom-size print to size (cutting off the white margins) is included in the price and isn't the "manual cutting" in `policy-effort-pricing`: quote it normally. Cutting out shapes, sticking or mounting prints, or a large order where every print has to be cut by hand is manual cutting or assembly: follow `policy-effort-pricing`.
+
+Larger than A0, or canvas larger than A1: say it's often possible and use `ask_owner` for the price. Several canvas pieces still follow `print-canvas-internal`. Banners follow `banners`, not this entry. Orders over €100 still follow `policy-large-orders`.
+
 ### print-canvas
 **Visibility:** public · **Status:** confirmed
 
@@ -354,7 +374,7 @@ We print on canvas in the shop. Price per piece: A4 €20 colour / €15 black &
 ### print-canvas-internal
 **Visibility:** internal · **Status:** confirmed
 
-Canvas is a rare, special job. You may say we do it and give the listed price for a single piece. For anything the list doesn't cover (several pieces, other sizes, special requests), don't work out a price: use `ask_owner`.
+Canvas is a rare, special job. You may say we do it and give the listed price for a single piece, including a custom size up to A1, charged as the next canvas size up (see `print-custom-sizes`). For anything else (several pieces, larger than A1, special requests), don't work out a price: use `ask_owner`.
 
 ### discount-students-large-format
 **Visibility:** public · **Status:** confirmed
@@ -492,6 +512,10 @@ Photo prints on photo paper, price per print by number of prints in the job:
 |---|---|---|---|
 | 15×10 cm | €0.50 | €0.40 | €0.35 |
 | 15×20 cm | €1.00 | €0.80 | €0.70 |
+
+We print photos on photo paper in any custom size up to 15×20 cm, not only the two sizes above. A custom size is printed on the smallest photo size it fits on and trimmed to size, and it's usually charged as that size: up to 15×10 cm as 15×10, anything larger up to 15×20 cm as 15×20. Example: a 13×18 cm photo is charged as 15×20 (€1.00 each for 1–50 prints). Staff confirm the final price when they see the photo.
+
+Photos larger than 15×20 cm can't go on photo paper. We print them on glossy card instead, the closest to photo paper (A4 and A3, see `paper-special`), or on our large format papers for bigger sizes (see `print-custom-sizes`). Staff in the shop help you pick the best option.
 
 ---
 
