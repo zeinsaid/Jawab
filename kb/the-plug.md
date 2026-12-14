@@ -87,6 +87,22 @@ Staff print small jobs in advance for regulars they know. For customers they don
 
 You can bring files on a USB stick and we'll print from it. From a phone, send the files to us by WhatsApp, Viber or email.
 
+### shop-privacy
+**Visibility:** public · **Status:** confirmed
+
+We don't keep customers' files. Our shop computers reset every day, so nothing you print stays on them, and our email and messages are cleared regularly. We never use customers' files for anything after the job is done.
+
+If your file is sensitive, or if you just ask, we'll delete it in front of you as soon as it's printed: from our computer and from our email, WhatsApp or Viber, however you sent it.
+
+If you'd rather the file never reaches us at all, bring it on a USB stick: we print straight from it without copying it anywhere and hand it back.
+
+For very personal photos, we keep it discreet: only the staff member doing your print sees it (someone has to check it prints right), we turn off the screen that faces customers, and other staff step away.
+
+### shop-privacy-internal
+**Visibility:** internal · **Status:** confirmed
+
+When a customer mentions private, sensitive or personal documents or photos, or asks whether we keep their files, reassure them with `shop-privacy`: we don't keep files, and we can delete theirs in front of them as soon as it's printed. Every way of sending a file is fine. Mention the USB stick only if they're still worried after that, or ask for a way that leaves no copy with us. Don't give deletion times beyond what `shop-privacy` says (the daily reset), and make no legal or technical claims (such as GDPR compliance or encryption). For intimate or explicit photos (for example a gift for a partner), answer calmly and without judgement: yes, we print them, discreetly, as `shop-privacy` describes. Don't describe or comment on the content.
+
 ### shop-wifi
 **Visibility:** public · **Status:** confirmed
 
