@@ -196,7 +196,7 @@ requires-dist = [
     { name = "httpx" },
     { name = "psycopg", extras = ["binary"] },
     { name = "pydantic" },
-    { name = "shop-assistant", extras = ["openai"], git = "https://github.com/zeinsaid/Shop-Assistant?tag=v1.1.0" },
+    { name = "shop-assistant", extras = ["openai"], git = "https://github.com/zeinsaid/Shop-Assistant?tag=v1.2.0" },
     { name = "sqlalchemy", specifier = ">=2,<3" },
     { name = "uvicorn" },
 ]
@@ -563,8 +563,8 @@ wheels = [
 
 [[package]]
 name = "shop-assistant"
-version = "1.1.0"
-source = { git = "https://github.com/zeinsaid/Shop-Assistant?tag=v1.1.0#b0cab0310affbd0578973042a0815518111741d8" }
+version = "1.2.0"
+source = { git = "https://github.com/zeinsaid/Shop-Assistant?tag=v1.2.0#e8738dbc7f6ebfd5bec7f36481087d2c8daa2129" }
 dependencies = [
     { name = "pydantic" },
 ]

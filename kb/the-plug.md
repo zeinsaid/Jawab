@@ -65,12 +65,12 @@ We accept card and cash. Bank transfer is possible for some orders; arrange it w
 ### turnaround-standard
 **Visibility:** public · **Status:** confirmed
 
-Most jobs are done on the spot, usually while you wait: standard printing (A4/A3), large format, special paper, scanning, photo prints, passport and ID photos, canvas prints, spiral binding, stapled booklets, lamination, and pre-cut or whole-sheet stickers. Mugs, key rings and other printed gifts are done on the spot too, on our standard items. A specific style (say, a mug with a coloured handle) or a special item like a teddy bear may need to come in, which takes until the next working day. Tumblers are never in stock: we order one in for you, which takes 1–2 working days to arrive, then we print it. Business cards, custom-cut stickers, and vinyl or sublimation t-shirts usually take one working day. DTF t-shirts take at least 3 working days, hardcovers about 3 working days, and stamps one working day. Very large orders take longer, for example scanning a whole book. If you need something urgently, ask and we'll do our best to have it ready the same day.
+Most jobs are done on the spot, usually while you wait: standard printing (A4/A3), large format, special paper, scanning, photo prints, passport and ID photos, canvas prints, spiral binding, stapled booklets, lamination, and pre-cut or whole-sheet stickers. Mugs, key rings and other printed gifts are done on the spot too, on our standard items. A specific style (say, a mug with a coloured handle) or a special item like a teddy bear may need to come in, which takes until the next working day. Tumblers are never in stock: we order one in for you, which takes 1–2 working days to arrive, then we print it. Phone cases are ordered in too, for your phone model: ask staff how long it takes. Business cards, custom-cut stickers, and vinyl or sublimation t-shirts usually take one working day. DTF t-shirts take at least 3 working days, hardcovers about 3 working days, and stamps one working day. Very large orders take longer, for example scanning a whole book. If you need something urgently, ask and we'll do our best to have it ready the same day.
 
 ### turnaround-internal
 **Visibility:** internal · **Status:** confirmed
 
-Standard A4/A3 and large format printing can always be promised on the spot, including on special paper, unless the order is very large (then use `ask_owner` for the timing). The other jobs `turnaround-standard` lists as on the spot can be promised on the spot too, unless the order is very large (then use `ask_owner`). That includes mugs, key rings and other printed gifts on our standard items, which are always in stock. A specific style (such as a mug with a coloured handle), a special item such as a teddy bear, or a particular t-shirt size or colour may need to be ordered in: if the customer needs one of those by a set time, use `ask_owner`. Tumblers are always ordered in: if the customer needs one sooner than 2 working days, say we can't promise it by then (it takes 1–2 working days to arrive) and suggest a mug, which we print on the spot. Use `ask_owner` only if they need a tumbler by a set date further out. Never promise anything faster than `turnaround-standard` says. Printing on the spot means while the customer is in the shop; printing ahead for pickup follows `shop-payment-internal`.
+Standard A4/A3 and large format printing can always be promised on the spot, including on special paper, unless the order is very large (then use `ask_owner` for the timing). The other jobs `turnaround-standard` lists as on the spot can be promised on the spot too, unless the order is very large (then use `ask_owner`). That includes mugs, key rings and other printed gifts on our standard items, which are always in stock. A specific style (such as a mug with a coloured handle), a special item such as a teddy bear or a phone case, or a particular t-shirt size or colour may need to be ordered in: if the customer needs one of those by a set time, use `ask_owner`. Tumblers are always ordered in: if the customer needs one sooner than 2 working days, say we can't promise it by then (it takes 1–2 working days to arrive) and suggest a mug, which we print on the spot. Use `ask_owner` only if they need a tumbler by a set date further out. Never promise anything faster than `turnaround-standard` says. Printing on the spot means while the customer is in the shop; printing ahead for pickup follows `shop-payment-internal`.
 
 ### shop-payment-timing
 **Visibility:** public · **Status:** confirmed
@@ -547,7 +547,8 @@ Photos larger than 15×20 cm can't go on photo paper. We print them on glossy ca
 
 Custom printed items, price per piece:
 - Mugs: €12 for 1, €10 each for 2–4, €8 each for 5 or more. Printing on a non-standard mug adds €2 per mug, and staff check it can be printed.
-- Tumblers: printed to order. We don't keep them in stock: we order one in for you, which takes 1–2 working days to arrive. Ask staff in the shop for the price. For a gift, we'd usually suggest a mug, which we print on the spot.
+- Tumblers: printed to order. We don't keep them in stock: we order one in for you, which takes 1–2 working days to arrive. Ask staff in the shop for the price. If you need it sooner, a mug is a good alternative: we always have mugs in stock and print them on the spot.
+- Phone cases: printed to order. We don't keep them in stock: we order one in for your phone model, and which models we can get depends on what's available. Ask staff in the shop for the price and how long it takes.
 - Coasters, key rings and name badges: €8 for 1, €7.50 each for 2–4, €5 each for 5 or more.
 - Tote bags and pillows: €25 printed on one side, €30 on both sides. Bringing your own tote bag takes €5 off.
 - Slates: €20 (10×15 cm), €25 (15×20 cm), €30 (30×30 cm).
@@ -559,7 +560,7 @@ The more you order, the better the price. Staff can show you catalogues of shirt
 ### merch-items-internal
 **Visibility:** internal · **Status:** confirmed
 
-For more than one tote bag, pillow or slate, don't work out a price: say the more you order, the better the price, and use `handoff` with reason `lead` if the customer wants an actual price.
+For more than one tote bag, pillow or slate, don't work out a price: say the more you order, the better the price, and use `handoff` with reason `lead` if the customer wants an actual price. Whether we can get a phone case for a particular phone model is a question for `ask_owner`; never say a model is or isn't available.
 
 ### mug-printing-area
 **Visibility:** public · **Status:** confirmed

@@ -48,7 +48,7 @@ Jawab installs the engine as a Python package, pinned to a release tag:
 dependencies = ["shop-assistant[openai]"]
 
 [tool.uv.sources]
-shop-assistant = { git = "https://github.com/zeinsaid/Shop-Assistant", tag = "v1.1.0" }
+shop-assistant = { git = "https://github.com/zeinsaid/Shop-Assistant", tag = "v1.2.0" }
 ```
 
 and uses it like any library:
