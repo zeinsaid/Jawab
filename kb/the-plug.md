@@ -65,12 +65,12 @@ We accept card and cash. Bank transfer is possible for some orders; arrange it w
 ### turnaround-standard
 **Visibility:** public · **Status:** confirmed
 
-Most jobs are done on the spot, usually while you wait: standard printing (A4/A3), large format, special paper, scanning, photo prints, passport and ID photos, canvas prints, spiral binding, stapled booklets, lamination, and pre-cut or whole-sheet stickers. Mugs, key rings and other printed gifts are done on the spot too, on our standard items. A specific style (say, a mug with a coloured handle) or a special item like a teddy bear may need to come in, which takes until the next working day. Business cards, custom-cut stickers, and vinyl or sublimation t-shirts usually take one working day. DTF t-shirts take at least 3 working days, hardcovers about 3 working days, and stamps one working day. Very large orders take longer, for example scanning a whole book. If you need something urgently, ask and we'll do our best to have it ready the same day.
+Most jobs are done on the spot, usually while you wait: standard printing (A4/A3), large format, special paper, scanning, photo prints, passport and ID photos, canvas prints, spiral binding, stapled booklets, lamination, and pre-cut or whole-sheet stickers. Mugs, key rings and other printed gifts are done on the spot too, on our standard items. A specific style (say, a mug with a coloured handle) or a special item like a teddy bear may need to come in, which takes until the next working day. Tumblers are never in stock: we order one in for you, which takes 1–2 working days to arrive, then we print it. Business cards, custom-cut stickers, and vinyl or sublimation t-shirts usually take one working day. DTF t-shirts take at least 3 working days, hardcovers about 3 working days, and stamps one working day. Very large orders take longer, for example scanning a whole book. If you need something urgently, ask and we'll do our best to have it ready the same day.
 
 ### turnaround-internal
 **Visibility:** internal · **Status:** confirmed
 
-Standard A4/A3 and large format printing can always be promised on the spot, including on special paper, unless the order is very large (then use `ask_owner` for the timing). The other jobs `turnaround-standard` lists as on the spot can be promised on the spot too, unless the order is very large (then use `ask_owner`). That includes mugs, key rings and other printed gifts on our standard items, which are always in stock. A specific style (such as a mug with a coloured handle), a special item such as a teddy bear, or a particular t-shirt size or colour may need to be ordered in: if the customer needs one of those by a set time, use `ask_owner`. Never promise anything faster than `turnaround-standard` says. Printing on the spot means while the customer is in the shop; printing ahead for pickup follows `shop-payment-internal`.
+Standard A4/A3 and large format printing can always be promised on the spot, including on special paper, unless the order is very large (then use `ask_owner` for the timing). The other jobs `turnaround-standard` lists as on the spot can be promised on the spot too, unless the order is very large (then use `ask_owner`). That includes mugs, key rings and other printed gifts on our standard items, which are always in stock. A specific style (such as a mug with a coloured handle), a special item such as a teddy bear or a tumbler, or a particular t-shirt size or colour may need to be ordered in: if the customer needs one of those by a set time, use `ask_owner`. Never promise anything faster than `turnaround-standard` says. Printing on the spot means while the customer is in the shop; printing ahead for pickup follows `shop-payment-internal`.
 
 ### shop-payment-timing
 **Visibility:** public · **Status:** confirmed
@@ -285,6 +285,11 @@ A3 colour, price per page by total pages in the job:
 | Pages | 1–5 | 6–20 | 21–50 | 51–100 | 101–200 | 201–400 | 401–500 | 501–1000 | 1001+ |
 |---|---|---|---|---|---|---|---|---|---|
 | € per page | 1.00 | 0.80 | 0.70 | 0.60 | 0.54 | 0.46 | 0.40 | 0.34 | 0.30 |
+
+### calendar-printing
+**Visibility:** public · **Status:** confirmed
+
+We don't sell ready-made calendars, but we can print calendars. You can choose a design with our staff in the shop or bring your own design in advance. Calendar printing is available in A4 or A3, on special paper, and with finishing options such as binding and lamination.
 
 ---
 
@@ -542,18 +547,24 @@ Photos larger than 15×20 cm can't go on photo paper. We print them on glossy ca
 
 Custom printed items, price per piece:
 - Mugs: €12 for 1, €10 each for 2–4, €8 each for 5 or more. Printing on a non-standard mug adds €2 per mug, and staff check it can be printed.
+- Tumblers: printed to order. We don't keep them in stock: we order one in for you, which takes 1–2 working days to arrive. Ask staff in the shop for the price. For a gift, we'd usually suggest a mug, which we print on the spot.
 - Coasters, key rings and name badges: €8 for 1, €7.50 each for 2–4, €5 each for 5 or more.
 - Tote bags and pillows: €25 printed on one side, €30 on both sides. Bringing your own tote bag takes €5 off.
 - Slates: €20 (10×15 cm), €25 (15×20 cm), €30 (30×30 cm).
 - Wooden photo slates (18×27 cm): €30 for 1, €25 each for 2–4, €18 each for 5 or more.
 - Teddy bears: €25 for 1, €20 each for 2–4, €18 each for 5 or more.
 
-The more you order, the better the price. Staff can show you catalogues of shirts, hoodies, mugs, keychains and other printable items in the shop.
+The more you order, the better the price. Staff can show you catalogues of shirts, hoodies, mugs, keychains, teddy bears and other printable items in the shop. Our website lists the items we print on, but it has no photos of them.
 
 ### merch-items-internal
 **Visibility:** internal · **Status:** confirmed
 
 For more than one tote bag, pillow or slate, don't work out a price: say the more you order, the better the price, and use `handoff` with reason `lead` if the customer wants an actual price.
+
+### mug-printing-area
+**Visibility:** public · **Status:** confirmed
+
+The maximum printing area on our mugs is 9 cm high by 21 cm around the mug. This is the printable area, not edge-to-edge printing. We can usually prepare designs to fit this layout in the shop. Customers who prefer and are comfortable editing designs can bring a print-ready design sized to fit within this area.
 
 ### merch-catalogue
 **Visibility:** internal · **Status:** confirmed
